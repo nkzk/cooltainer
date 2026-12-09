@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.22](https://github.com/nkzk/cooltainer/compare/v0.1.21...v0.1.22) (2026-12-09)
+
+
+### Bug Fixes
+
+* Update dependency kubevirt/kubevirt to v1.10.0 ([#141](https://github.com/nkzk/cooltainer/issues/141)) ([7c2f164](https://github.com/nkzk/cooltainer/commit/7c2f1641031fcdbaad132e2e61543134b9a96b52))
+* Update dependency nats-io/natscli to v0.5.2 ([#138](https://github.com/nkzk/cooltainer/issues/138)) ([6a50af5](https://github.com/nkzk/cooltainer/commit/6a50af57a144443d3f6fef78a30b5ab3f68a2ab2))
+* Update dependency nats-io/nsc to v2.15.1 ([#139](https://github.com/nkzk/cooltainer/issues/139)) ([a9e15cd](https://github.com/nkzk/cooltainer/commit/a9e15cd8553f385d62be095f808a003e2d003cff))
+
 ## [0.1.21](https://github.com/nkzk/cooltainer/compare/v0.1.20...v0.1.21) (2026-11-11)
 
 
